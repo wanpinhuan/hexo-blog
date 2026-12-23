@@ -1,5 +1,6 @@
 ---
 title: 你好，世界
+cover: /images/hello-world.svg
 ---
 欢迎来到我的博客。这里将记录值得分享的想法与日常。
 

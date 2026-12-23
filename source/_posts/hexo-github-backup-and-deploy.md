@@ -1,6 +1,7 @@
 ---
 title: Windows 新手指南：备份 Hexo 博客并推送到 GitHub Pages
 date: 2026-12-23 12:05:00
+cover: /images/github-backup-deploy.svg
 categories:
   - Hexo
 tags:

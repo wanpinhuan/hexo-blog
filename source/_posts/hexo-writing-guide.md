@@ -1,6 +1,7 @@
 ---
 title: Hexo 新手写作指南：从新建文章到发布
 date: 2026-12-23 12:00:00
+cover: /images/hexo-writing-guide.svg
 categories:
   - Hexo
 tags:
